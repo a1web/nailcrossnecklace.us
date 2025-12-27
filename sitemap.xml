@@ -4,6 +4,42 @@
 		<loc>http://www.nailcrossnecklace.us/</loc>
 		<lastmod>2008-06-23</lastmod>
 		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-   </url> 
+		<priority>1.0</priority>
+   </url>
+	<url>
+		<loc>http://www.nailcrossnecklace.us/about/</loc>
+		<lastmod>2008-07-12</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.9</priority>
+   </url>
+	<url>
+		<loc>http://www.nailcrossnecklace.us/links/</loc>
+		<lastmod>2008-07-12</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.4</priority>
+   </url>
+	<url>
+		<loc>http://www.nailcrossnecklace.us/privacy/</loc>
+		<lastmod>2008-07-12</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.1</priority>
+   </url>
+	<url>
+		<loc>http://www.nailcrossnecklace.us/terms/</loc>
+		<lastmod>2008-07-12</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.1</priority>
+   </url>
+	<url>
+		<loc>http://www.nailcrossnecklace.us/faq/</loc>
+		<lastmod>2008-07-12</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.3</priority>
+   </url>
+	<url>
+		<loc>http://www.nailcrossnecklace.us/contact/</loc>
+		<lastmod>2008-07-12</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.1</priority>
+   </url>
 </urlset>
